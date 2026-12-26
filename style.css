@@ -1,1 +1,16 @@
-body { font-family: sans-serif; }
+*{box-sizing:border-box}
+body{margin:0;background:#0c0c0e;color:#eee;font:17px/1.6 system-ui,sans-serif}
+header,main,footer{max-width:1100px;margin:auto;padding:20px}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+a{color:inherit}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a,.logo{text-decoration:none}
+.logo{font-weight:800;letter-spacing:.1em}
+nav a[aria-current]{border-bottom:2px solid #fff}
+h1{font-size:clamp(2.2rem,7vw,5rem);line-height:1.05}
+.hero{min-height:70vh;display:flex;flex-direction:column;justify-content:flex-end;padding:32px;background-size:cover;background-position:center;text-shadow:0 2px 12px #000}
+.hero p{max-width:520px}
+.btn{align-self:flex-start;padding:12px 28px;border:1px solid #fff;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin:32px 0}
+img{width:100%;aspect-ratio:4/3;object-fit:cover}
+footer{color:#999;border-top:1px solid #333}
